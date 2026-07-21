@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Applied Jobs</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container mt-5">
+
+    <h2 class="mb-4">Your Applied Jobs</h2>
+
+    <a href="/" class="btn btn-secondary mb-3">
+        ← Back Home
+    </a>
+
+    <table class="table table-striped table-hover table-bordered">
+
+        <thead class="table-dark">
+
+            <tr>
+                <th>Company</th>
+                <th>Role</th>
+                <th>Location</th>
+                <th>Salary</th>
+                <th>Status</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            {% for item in jobs %}
+
+            <tr>
+
+                <td>{{ item.company }}</td>
+                <td>{{ item.role }}</td>
+                <td>{{ item.location }}</td>
+                <td>{{ item.salary }}</td>
+
+                <td>
+                    <span class="badge bg-primary">
+                        {{ item.status }}
+                    </span>
+                </td>
+
+            </tr>
+
+            {% endfor %}
+
+        </tbody>
+
+    </table>
+
+</div>
+</body>
+</html>

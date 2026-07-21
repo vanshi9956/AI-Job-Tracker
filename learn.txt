@@ -1,0 +1,12 @@
+1) create main.py and bsic setup for fastapi
+2) create db.py and then importing basic libraries
+3) connect tidb database through create_engine and then sessionlocal and use base
+4) create models.py and make tables for database then make those table in database
+5) make schema.py to define the feilds to show or hide
+
+noww database is connected and fast api basic is running 
+NEXT STEPS!
+ 4) make api requests get and post in main.py
+
+
+ 
